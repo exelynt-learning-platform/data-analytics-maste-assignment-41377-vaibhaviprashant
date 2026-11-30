@@ -1,0 +1,23 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+*.secret
+credentials.json
+
+# Large raw data files and datasets
+*.csv
+*.xlsx
+*.parquet
+*.zip
+data/raw/
+
+# Python cache
+__pycache__/
+*.pyc
