@@ -16,7 +16,7 @@ This project demonstrates an end-to-end Git and GitHub version control workflow 
 ## Setup & Remote Connection Steps
 1. Initialize local Git repository: `git init`
 2. Stage and commit project files: `git add .` and `git commit -m "Initial commit"`
-3. Connect to public GitHub repository: `git remote add origin https:‌//://github.com`
+3. Connect to public GitHub repository: `git remote add origin https://github.com/vaibhavi-54/git-remote-demo.git`
 4. Push all branches to remote: `git push -u origin --all`
 
 ## Merge Conflict Resolution Explanation
