@@ -1,4 +1,4 @@
-Output of `git remote -v :
+Output of `git remote -v`
 
 origin  https://github.com (fetch)
 origin  https://github.com (push)
