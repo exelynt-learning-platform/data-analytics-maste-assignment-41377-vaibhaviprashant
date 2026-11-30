@@ -1,6 +1,9 @@
+```text
 $ git remote -v
-origin  https://vaibhavi-54/git-remote-demo.github.com (fetch)
-origin  https://vaibhavi-54/git-remote-demo.github.com (push)
+origin  https://github.com (fetch)
+origin  https://github.com (push)
+```
 
 Local Repository: A version-controlled folder stored on your own computer where you can track files, stage changes, and make commits offline.
-Remote Repository:  A version of your project hosted online on GitHub that acts as a cloud backup and lets you share, push, and pull code from anywhere.
+
+Remote Repository: A version of your project hosted online on GitHub (`https://github.com`). Here, `origin` is the alias for this remote repository, acting as a shared source of truth where teams use `git push` to upload local commits and `git pull` to download updates.
